@@ -12,11 +12,11 @@ void mainImage(out vec4 fragColor ,  in vec2 fragCoord){
 
     vec2 offset = normalize(uv - center) * wave * 0.05;
     vec4 color = texture(iChannel0, uv+offset);
-    vec3 intensity = color.rgb * (0.5 + 0.5 * wave);
-    intensity = clamp(intensity, 0.0, 1.0);
+    fragColor = color;
+    // vec3 intensity = color.rgb * (0.5 + 0.5 * wave);
+    // intensity = clamp(intensity, 0.0, 1.0);
     // intensity = intensity / (1.0 + intensity); 
-
-    fragColor = vec4(intensity, 1.0);
+    // fragColor = vec4(intensity, 1.0);
 
 }
 
