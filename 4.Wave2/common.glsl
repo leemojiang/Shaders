@@ -4,7 +4,7 @@
 
 // 波速 c, 时间步 dt, 单元长度 h
 #iUniform float uWaveSpeed = 1.0 in {0.0,100.0}  // c
-#iUniform float uDeltaTime = 0.001 in {0.0,1.0}  // Δt
+#iUniform float uDeltaTime = 0.015 in {0.0,1.0}  // Δt
 #iUniform float uGridSpacing = 1 in {0.0,10} // h
 
 // 阻尼系数 γ

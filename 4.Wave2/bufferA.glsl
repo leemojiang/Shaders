@@ -3,6 +3,15 @@
 #iChannel1 "file://./BufferB.glsl"
 #include "common.glsl"
 
+#iChannel0::MinFilter "Linear"
+#iChannel0::MagFilter "Linear"
+#iChannel0::WrapMode "Clamp"
+#iChannel1::MinFilter "Linear"
+#iChannel1::MagFilter "Linear"
+#iChannel1::WrapMode "Clamp"
+
+
+
 void mainImage(out vec4 fragColor, in vec2 fragCoord) {
     vec2 uv = fragCoord / iResolution.xy;
 
